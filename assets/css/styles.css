@@ -1,0 +1,19 @@
+img:hover {
+  filter: grayscale(80);
+}
+
+img {
+}
+
+img:hover {
+  filter: invert(80);
+}
+
+.titulos:hover {
+  color: var(--bs-danger);
+}
+
+.titulos {
+  color: WHITE;
+}
+
